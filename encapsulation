@@ -1,0 +1,10 @@
+class student:
+    def __init__(self,marks):
+        self.__marks=marks
+
+    def set_marks(self):
+        print("set mark:", self.__marks)
+    def get_marks(self):
+        print("get marks:",self.__marks)
+c1=student(101)
+c1.get_marks()
